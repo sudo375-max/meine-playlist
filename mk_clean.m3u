@@ -1,0 +1,33 @@
+#EXTM3U
+#EXTINF:-1 group-title="North Macedonia",Kanal 5
+https://teve.mk/tvstanici/2/playlist.m3u8
+#EXTINF:-1 group-title="North Macedonia",Sitel
+https://teve.mk/tvstanici/s1/playlist.m3u8
+#EXTINF:-1 group-title="North Macedonia",TV 21
+https://t2.tvmak.com/tv/TV21MK.m3u8?QScgsh2FfM
+#EXTINF:-1 group-title="North Macedonia",Televizija Zdravkin
+http://zdravkin.hugo.mk:1935/live/zdravkin/playlist.m3u8
+#EXTINF:-1 group-title="North Macedonia",Orbis
+http://tvorbis.hugo.mk:1935/live/orbis/index.m3u8
+#EXTINF:-1 group-title="North Macedonia",Nasha TV
+https://stream.nasatv.com.mk/hls/nasatv_live.m3u8
+#EXTINF:-1 group-title="North Macedonia",Cool TV
+https://stream.nasatv.com.mk/cooltv/hls/cooltv_live.m3u8
+#EXTINF:-1 group-title="North Macedonia",Folk TV
+https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8
+#EXTINF:-1 group-title="North Macedonia",Jazz TV
+https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8
+#EXTINF:-1 group-title="North Macedonia",Love TV
+https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
+#EXTINF:-1 group-title="North Macedonia",Rock TV
+https://stream.nasatv.com.mk/rocktv/hls/rocktv_live.m3u8
+#EXTINF:-1 group-title="North Macedonia",Sky Folk
+https://skyfolk.mk/live.m3u8
+#EXTINF:-1 group-title="North Macedonia",Hugo 2
+http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8
+#EXTINF:-1 group-title="North Macedonia",Folk Club TV
+http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
+#EXTINF:-1 group-title="North Macedonia",INTV
+http://tv1.intv.mk:1935/live/intv/index.m3u8
+#EXTINF:-1 group-title="North Macedonia",Vistel
+https://live.vtv.mk/live/vtv/chunks.m3u8
