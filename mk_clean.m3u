@@ -31,3 +31,5 @@ http://tv1.intv.mk:1935/live2/folkklub/index.m3u8
 http://tv1.intv.mk:1935/live/intv/index.m3u8
 #EXTINF:-1 group-title="North Macedonia",Vistel
 https://live.vtv.mk/live/vtv/chunks.m3u8
+#EXTINF:-1 group-title="North Macedonia",IDJTV
+https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv
